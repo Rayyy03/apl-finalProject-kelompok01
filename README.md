@@ -12,7 +12,7 @@ Proyek kelompok perancangan arsitektur perangkat lunak menggunakan **Attribute-D
 |---|---|---|
 | 1 | Abrar Raynaldo Arifuddin | 13020240101 |
 | 2 | Muh. Widhyadana Rafi'Putra | 13020240108 |
-| 3 | | |
+| 3 | - | - |
 
 ## Tujuan
 
