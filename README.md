@@ -21,7 +21,7 @@ Repository ini berisi seluruh artefak perancangan arsitektur menggunakan metode 
 
 | Kode | Nama Lengkap | Stambuk / NIM | Akun GitHub |
 |---|---|---|---|
-| **A1** | Muhammad Widyadhana Rafi Putra | `13020240108` | [@Kiano-Ksl](https://github.com/Kiano-Ksl) |
+| **A1** | Muhammad Widyadhana Rafi Putra | `13020240108` | [@ignotus-VK](https://github.com/ignotus-VK) |
 | **A2** | Abrar Raynaldo Arifuddin | `13020240101` | [@Rayyy03](https://github.com/Rayyy03) |
 
 Pembagian kerja 30 item (`T01`–`T30`, adil 15 `A1` dan 15 `A2`) tercatat di [`contributions/pembagian-tugas.md`](contributions/pembagian-tugas.md).
