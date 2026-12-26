@@ -1,0 +1,60 @@
+{
+  "test_item": "T28 - Pengujian Aktual Skenario Atribut Kualitas (QA-01, QA-02, QA-03)",
+  "executed_at_utc": "2026-12-25T16:38:10.389848+00:00",
+  "environment": {
+    "os": "Windows 11",
+    "python_version": "3.14.10",
+    "architecture": "Modular Monolith (FastAPI + Isolated SQLite + Local Object Store + Async Worker)",
+    "screenshot_evidence": "evidence/hasil-pengujian/ss-05-hasil-uji-t28-windows11.png"
+  },
+  "all_passed": true,
+  "results": {
+    "QA-01": {
+      "id": "QA-01",
+      "passed": true,
+      "categories_tested": 16,
+      "report_types_supported": 5,
+      "old_dakwah_unit": "Biro Akademik & Fakultas",
+      "new_dakwah_unit": "Lembaga Dakwah & Pesantren Kampus (LDPK)",
+      "other_categories_intact": true,
+      "controller_lines_changed": 0,
+      "new_strategy_loc": 7,
+      "downtime_sec": 0.0
+    },
+    "QA-02": {
+      "id": "QA-02",
+      "passed": true,
+      "secret_reports_tested": 10,
+      "masking_rate_pct": 100.0,
+      "pii_leak_count": 0,
+      "illegal_vault_attempts": 10,
+      "deny_403_rate_pct": 100.0,
+      "admin_vault_access_ok": true,
+      "zero_pii_columns_in_core_db": true,
+      "audit_entries_recorded": 21,
+      "audit_latency_avg_ms": 11.575,
+      "audit_latency_p95_ms": 19.395,
+      "audit_latency_max_ms": 35.468
+    },
+    "QA-03": {
+      "id": "QA-03",
+      "passed": true,
+      "concurrent_submissions": 50,
+      "tickets_recorded": 50,
+      "ticket_recording_rate_pct": 100.0,
+      "submit_latency_p95_ms": 220.819,
+      "queue_delivered_count": 40,
+      "queue_dlq_count": 10,
+      "max_retry_observed": 3,
+      "all_failed_retried_exact_3x": true,
+      "evidence_10mb_status": 201,
+      "evidence_over_10mb_status": 413,
+      "evidence_bad_format_status": 400,
+      "zero_blob_in_core_db": true,
+      "tracking_requests": 50,
+      "tracking_latency_avg_ms": 4.228,
+      "tracking_latency_p95_ms": 15.257,
+      "tracking_latency_max_ms": 29.538
+    }
+  }
+}
