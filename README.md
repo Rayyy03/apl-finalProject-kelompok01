@@ -17,7 +17,7 @@ Repository ini berisi seluruh artefak perancangan arsitektur menggunakan metode 
 | **Dosen Pengampu** | Ir. Mardiyyah Hasnawi, S.Kom., M.T., MTA. |
 | **Layanan Studi Kasus** | AMANAH UMI (`https://umi.ac.id/amanah`) |
 | **Referensi UTS (Tugas 1)** | [Rayyy03/apl-tugas1-kelompok01](https://github.com/Rayyy03/apl-tugas1-kelompok01) |
-| **Target Laporan Akhir** | `report/FinalProject_C4_Kelompok01_AMANAH-UMI.pdf` |
+| **Target Laporan Akhir** | [`report/FinalProject_C4_Kelompok01_AMANAH-UMI.pdf`](https://github.com/Rayyy03/apl-finalProject-kelompok01/blob/main/report/FinalProject_C4_Kelompok01_AMANAH-UMI.pdf) |
 
 | Kode | Nama Lengkap | Stambuk / NIM | Akun GitHub |
 |---|---|---|---|
