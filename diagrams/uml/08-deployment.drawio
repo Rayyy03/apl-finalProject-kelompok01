@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="uml-08-deployment" name="08 Deployment Diagram">
+    <mxGraphModel dx="1560" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1520" pageHeight="880" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16.5px;&quot;&gt;Deployment Diagram (UML 2.5.1) — Topologi Node, Lingkungan Eksekusi &amp;amp; Artefak AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.11 &amp;amp; 4.3 (Physical View)  |  Driver: CON-01, CON-04, QA-02, QA-03  |  Standar: OMG UML 2.5.1&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_user" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Perangkat Pengguna&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;(Pelapor, Staf Unit &amp;amp; Admin)&lt;/span&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.06;darkOpacity2=0.12;size=16;verticalAlign=top;align=center;spacingTop=8;fillColor=#FAFAFA;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="35" y="170" width="330" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="env_browser" value="&amp;laquo;executionEnvironment&amp;raquo;&lt;br&gt;&lt;b&gt;Web Browser&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#444444;&quot;&gt;(Chrome / Edge / Mobile)&lt;/span&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.04;darkOpacity2=0.09;size=12;verticalAlign=top;align=center;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="68" y="254" width="276" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="art_form" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;Form Publik AMANAH&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;umi.ac.id/amanah (Tanpa SSO)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="96" y="332" width="232" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="art_cek" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;Halaman Lacak Tiket&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;/amanah/cek &amp;amp; Panel Role&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="96" y="434" width="232" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_srv" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Server Aplikasi PDTI UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;(VM Tunggal Modular Monolith — Efisiensi Tim PDTI / CON-04)&lt;/span&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.06;darkOpacity2=0.12;size=16;verticalAlign=top;align=center;spacingTop=8;fillColor=#FAFAFA;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="515" y="88" width="560" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="env_py" value="&amp;laquo;executionEnvironment&amp;raquo;&lt;br&gt;&lt;b&gt;Python 3 / FastAPI &amp;amp; Uvicorn Runtime&lt;/b&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.04;darkOpacity2=0.09;size=12;verticalAlign=top;align=center;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="548" y="172" width="504" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="art_app" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;amanah-subsystem.py&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;main.py, disposition.py,&lt;br&gt;security.py, storage.py&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="574" y="240" width="224" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="art_wrk" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;notification-worker.py&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;NotificationQueueBroker &amp;amp;&lt;br&gt;Worker Pool (retry &amp;le; 3x, DLQ)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="814" y="240" width="222" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="env_store" value="&amp;laquo;executionEnvironment&amp;raquo;&lt;br&gt;&lt;b&gt;Penyimpanan Lokal / Terisolasi (SQLite WAL &amp;amp; Object Storage)&lt;/b&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.04;darkOpacity2=0.09;size=12;verticalAlign=top;align=center;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="548" y="464" width="504" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="art_core" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;ReportCoreDB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;report_core.db (0% PII/BLOB)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="574" y="528" width="224" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="art_vlt" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;IdentityVaultDB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;identity_vault.db (Terisolasi)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="814" y="528" width="222" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="art_evd" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;EvidenceObjectStore&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;evidence_objects/ (&amp;le; 10 MB)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="574" y="632" width="224" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="art_aud" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;AuditTrailLogger&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;audit_trail.db (Append-Only)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="814" y="632" width="222" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_ext" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Server Eksternal&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;(Layanan Pesan Kampus)&lt;/span&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.06;darkOpacity2=0.12;size=16;verticalAlign=top;align=center;spacingTop=8;fillColor=#FAFAFA;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1225" y="194" width="260" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="env_gw" value="&amp;laquo;executionEnvironment&amp;raquo;&lt;br&gt;&lt;b&gt;Gateway Email &amp;amp; WhatsApp&lt;/b&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.04;darkOpacity2=0.09;size=12;verticalAlign=top;align=center;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1254" y="282" width="212" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="art_smtp" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;SMTP Mail Relay&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Notifikasi Email Tiket&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1278" y="344" width="174" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="art_wa" value="&amp;laquo;artifact&amp;raquo;&lt;br&gt;&lt;b&gt;WhatsApp API Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Notifikasi WA Status&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#111111;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1278" y="430" width="174" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="cp_http" value="&amp;laquo;HTTPS / JSON&amp;raquo;&lt;br&gt;REST API (4 Endpoint)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#222222;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="365" y="340" as="sourcePoint" />
+            <mxPoint x="515" y="340" as="targetPoint" />
+            <mxPoint x="0" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cp_ext" value="&amp;laquo;SMTP / WhatsApp API&amp;raquo;&lt;br&gt;TLS Async (Retry &amp;le; 3x)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#222222;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1075" y="340" as="sourcePoint" />
+            <mxPoint x="1225" y="340" as="targetPoint" />
+            <mxPoint x="0" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cp_io" value="&amp;laquo;Local File I/O &amp;amp; SQLite WAL&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#222222;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="410" as="sourcePoint" />
+            <mxPoint x="800" y="464" as="targetPoint" />
+            <mxPoint x="104" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Notasi Standar OMG UML 2.5.1:&lt;/b&gt;  Kubus 3D &lt;b&gt;&amp;laquo;device&amp;raquo;&lt;/b&gt; &amp;amp; &lt;b&gt;&amp;laquo;executionEnvironment&amp;raquo;&lt;/b&gt; = Node perangkat keras &amp;amp; lingkungan eksekusi  |  Kotak &lt;b&gt;&amp;laquo;artifact&amp;raquo;&lt;/b&gt; = Berkas/penyimpanan terpasang pada node  |  Garis utuh tanpa panah = &lt;b&gt;Communication Path&lt;/b&gt; berlabel protokol jaringan (bukan flowchart)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="35" y="796" width="1450" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

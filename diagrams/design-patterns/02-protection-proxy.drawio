@@ -1,0 +1,150 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="dp-02-protection-proxy" name="02 Protection Proxy Pattern">
+    <mxGraphModel dx="1400" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="840" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Diagram Kelas Pola Desain 2 — Protection Proxy Pattern (AccessControlGuard)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.2 (Pola Desain GoF)  |  Driver: QA-02 (Masking 100% Rahasia, Tolak HTTP 403 &amp;amp; Audit &amp;lt; 200 ms), UC-03  |  Keputusan: ADR-002&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cli" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Client&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReportController&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="50" y="94" width="420" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="cli_a" value="- _access_guard: IReportAccessService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="cli">
+          <mxGeometry x="0" y="40" width="420" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="cli_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="cli">
+          <mxGeometry x="0" y="72" width="420" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cli_o" value="+ get_report_detail(ticket_code: str, role: str): Dict&lt;br&gt;+ get_vault_identity(identity_ref_id: str, role: str): Dict" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="cli">
+          <mxGeometry x="0" y="80" width="420" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="subj" value="&amp;laquo;interface&amp;raquo; &amp;laquo;Subject&amp;raquo;&lt;br&gt;&lt;b&gt;&lt;i&gt;IReportAccessService&lt;/i&gt;&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;swimlaneFillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="720" y="98" width="430" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="subj_a" value="" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="subj">
+          <mxGeometry x="0" y="40" width="430" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="subj_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#333333;" vertex="1" parent="subj">
+          <mxGeometry x="0" y="58" width="430" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="subj_o" value="+ getReport(ticketCode: str, role: str): Optional[Dict]&lt;br&gt;+ getIdentity(refId: str, role: str): Optional[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="subj">
+          <mxGeometry x="0" y="66" width="430" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="prx" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Protection Proxy&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;AccessControlGuard&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="50" y="342" width="420" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="prx_a" value="- _real_service: ReportDataService&lt;br&gt;- _audit: AuditTrailLogger" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="prx">
+          <mxGeometry x="0" y="40" width="420" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="prx_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="prx">
+          <mxGeometry x="0" y="86" width="420" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="prx_o" value="+ getReport(ticketCode: str, role: str): Optional[Dict]&lt;br&gt;+ getIdentity(refId: str, role: str): Optional[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="prx">
+          <mxGeometry x="0" y="94" width="420" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="real" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;RealSubject&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReportDataService&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="720" y="336" width="430" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="real_a" value="- _report_repo: IReportRepository&lt;br&gt;- _vault: IdentityVaultDB" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="real">
+          <mxGeometry x="0" y="40" width="430" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="real_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="real">
+          <mxGeometry x="0" y="86" width="430" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="real_o" value="+ getCoreReportOnly(ticketCode: str): Optional[Dict]&lt;br&gt;+ getReport(ticketCode: str, role: str): Optional[Dict]&lt;br&gt;+ getIdentity(refId: str, role: str): Optional[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="real">
+          <mxGeometry x="0" y="94" width="430" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="aud" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Audit Logger&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;AuditTrailLogger&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;swimlaneFillColor=#FFFFFF;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="50" y="588" width="380" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="aud_a" value="- _db_path: Path&lt;br&gt;- _lock: Lock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="aud">
+          <mxGeometry x="0" y="40" width="380" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="aud_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#D6B656;" vertex="1" parent="aud">
+          <mxGeometry x="0" y="84" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="aud_o" value="+ logAccess(role, id, act, dec, t0): Dict&lt;br&gt;+ listLogs(): List[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="aud">
+          <mxGeometry x="0" y="92" width="380" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="vlt" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Isolated Vault&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;IdentityVaultDB&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;swimlaneFillColor=#FFFFFF;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="490" y="588" width="380" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="vlt_a" value="- _db_path: Path&lt;br&gt;- _lock: Lock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="vlt">
+          <mxGeometry x="0" y="40" width="380" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="vlt_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#D6B656;" vertex="1" parent="vlt">
+          <mxGeometry x="0" y="84" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="vlt_o" value="+ saveIdentity(data: Dict[str, str]): str&lt;br&gt;+ findIdentity(refId: str): Optional[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="vlt">
+          <mxGeometry x="0" y="92" width="380" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Core Database&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReportCoreDB&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="930" y="588" width="380" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb_a" value="- _db_path: Path&lt;br&gt;- _lock: Lock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="cdb">
+          <mxGeometry x="0" y="40" width="380" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="cdb">
+          <mxGeometry x="0" y="84" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb_o" value="+ findByTicket(ticketCode: str): Optional[Dict]&lt;br&gt;+ saveReport(report: Dict): Dict" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="cdb">
+          <mxGeometry x="0" y="92" width="380" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cli" value="1        mengakses        1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="160" as="sourcePoint" />
+            <mxPoint x="720" y="160" as="targetPoint" />
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_prx_r" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="342" as="sourcePoint" />
+            <mxPoint x="870" y="222" as="targetPoint" />
+            <Array as="points"><mxPoint x="340" y="278" /><mxPoint x="870" y="278" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_real_r" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="985" y="336" as="sourcePoint" />
+            <mxPoint x="985" y="222" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_del" value="1    delegasi (jika sah)    1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="418" as="sourcePoint" />
+            <mxPoint x="720" y="418" as="targetPoint" />
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_aud" value="1  logAccess (&lt; 200 ms)  1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="494" as="sourcePoint" />
+            <mxPoint x="240" y="588" as="targetPoint" />
+            <mxPoint x="86" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vlt" value="1  baca PII (khusus Admin)  1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="825" y="504" as="sourcePoint" />
+            <mxPoint x="680" y="588" as="targetPoint" />
+            <Array as="points"><mxPoint x="825" y="544" /><mxPoint x="680" y="544" /></Array>
+            <mxPoint x="-58" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cdb" value="1  baca tiket inti  1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1045" y="504" as="sourcePoint" />
+            <mxPoint x="1120" y="588" as="targetPoint" />
+            <Array as="points"><mxPoint x="1045" y="544" /><mxPoint x="1120" y="544" /></Array>
+            <mxPoint x="56" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Pola &amp;amp; Standar OMG UML 2.5.1:&lt;/b&gt;  &lt;i&gt;AccessControlGuard&lt;/i&gt; (Protection Proxy) mencegat seluruh panggilan klien sebelum mencapai &lt;i&gt;ReportDataService&lt;/i&gt; (RealSubject): menyamarkan identitas Rahasia menjadi &lt;b&gt;[RAHASIA-TERLINDUNGI]&lt;/b&gt; bagi &lt;i&gt;UnitStaff&lt;/i&gt; tanpa menyentuh &lt;i&gt;IdentityVaultDB&lt;/i&gt;, menolak akses langsung vault selain &lt;i&gt;Admin&lt;/i&gt; (&lt;b&gt;HTTP 403&lt;/b&gt;), dan mencatat ke &lt;i&gt;AuditTrailLogger&lt;/i&gt; (&amp;lt; 200 ms)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="50" y="762" width="1260" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

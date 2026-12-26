@@ -1,0 +1,134 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="sketsa-iterasi-02" name="Sketsa Hasil Iterasi 2">
+    <mxGraphModel dx="1320" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="800" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Sketsa Arsitektur Hasil Iterasi 2 — Penambahan Protection Proxy, Identity Vault &amp;amp; Audit Log&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 3.2 (Langkah 6 Iterasi 2)  |  Driver: QA-02, UC-03, CON-03, CRN-02  |  Keputusan: ADR-002&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1200" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Panel Kiri: Elemen Hasil Iterasi 1 (x=30..410, y=84..584) -->
+        <mxCell id="box_iter1" value="&lt;b&gt;Elemen Hasil Iterasi 1 (Dipertahankan)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#888888;strokeWidth=1.4;verticalAlign=top;align=center;spacingTop=10;fontFamily=Helvetica;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="30" y="84" width="370" height="500" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i1_ctrl" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:2px;&quot;&gt;[Diperluas di Iterasi 2]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;ReportController&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;POST /api/reports&lt;br&gt;+ GET /api/reports/{code}&lt;br&gt;+ GET /api/vault/{ref_id}&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="124" width="310" height="96" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i1_svc" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:2px;&quot;&gt;[Hasil Iterasi 1]&lt;/div&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;ReportService &amp;amp;&lt;br&gt;DispositionRuleEngine&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Memisahkan PII pelapor sebelum simpan tiket&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="252" width="310" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i1_coredb" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;ReportCoreDB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Data tiket tanpa kolom PII&lt;br&gt;(hanya menyimpan identity_ref_id)&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="374" width="310" height="86" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i1_evd" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;EvidenceObjectStore&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Berkas bukti &amp;le; 10 MB (Hasil Iterasi 1)&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="484" width="310" height="78" as="geometry" />
+        </mxCell>
+
+        <!-- Koridor Tengah x=400..605 (205px ruang kosong murni!) -->
+
+        <!-- Panel Kanan: Zona Keamanan & Isolasi Privasi Baru Iterasi 2 (x=605..1250, y=84..584) -->
+        <mxCell id="zone_sec" value="&lt;b&gt;Zona Keamanan &amp;amp; Isolasi Privasi (Baru pada Iterasi 2 — ADR-002 / QA-02)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#333333;strokeWidth=1.6;dashed=1;dashPattern=8 6;verticalAlign=top;align=center;spacingTop=10;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="605" y="84" width="645" height="500" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i2_guard" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:3px;&quot;&gt;[Baru - Iterasi 2  |  Protection Proxy  |  IReportAccessService]&lt;/div&gt;&lt;b style=&quot;font-size:13.5px;&quot;&gt;AccessControlGuard&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#6C8EBF;margin:5px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11.5px;line-height:1.4;padding:0 10px;&quot;&gt;&amp;#8226; Peran &lt;i&gt;UnitStaff&lt;/i&gt; + Mode Rahasia &amp;rarr; 100% samarkan &lt;b&gt;[RAHASIA-TERLINDUNGI]&lt;/b&gt;&lt;br&gt;&amp;#8226; Akses langsung &lt;i&gt;/api/vault&lt;/i&gt; selain Admin &amp;rarr; tolak &lt;b&gt;HTTP 403 Forbidden&lt;/b&gt;&lt;br&gt;&amp;#8226; Wajib mencatat setiap keputusan akses ke &lt;i&gt;AuditTrailLogger&lt;/i&gt;&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="635" y="124" width="585" height="128" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i2_real" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:2px;&quot;&gt;[Baru - RealSubject]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;ReportDataService&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#222222;&quot;&gt;Mengambil data laporan inti &amp;amp;&lt;br&gt;membuka identitas Vault hanya&lt;br&gt;jika lolos otorisasi Admin&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="635" y="308" width="275" height="106" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i2_audit" value="&lt;b style=&quot;font-size:13px;&quot;&gt;AuditTrailLogger&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#222222;&quot;&gt;Tabel audit_logs append-only&lt;br&gt;(tanpa UPDATE / DELETE)&lt;br&gt;Waktu tulis &amp;lt; 200 ms&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;spacingTop=10;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="945" y="308" width="275" height="106" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i2_vault" value="&lt;b style=&quot;font-size:13px;&quot;&gt;IdentityVaultDB (SQLite Terisolasi)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#222222;&quot;&gt;Menyimpan Nama, NIM/NIP, dan Kontak terpisah dari ReportCoreDB.&lt;br&gt;Mode Anonim tidak menulis baris apa pun ke Vault.&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;spacingTop=10;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="635" y="468" width="585" height="94" as="geometry" />
+        </mxCell>
+
+        <!-- PANAH ORTHOGONAL BEBAS TABRAKAN -->
+        <!-- 1. ReportController -> AccessControlGuard (y=172 lurus di koridor 205px) -->
+        <mxCell id="e_ctrl_guard" value="GET laporan / vault (X-Actor-Role)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.375;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i1_ctrl" target="i2_guard">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-12" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 2. AccessControlGuard -> ReportDataService -->
+        <mxCell id="e_guard_real" value="delegasi jika sah" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.235;exitY=1;entryX=0.5;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i2_guard" target="i2_real">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-58" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 3. AccessControlGuard -> AuditTrailLogger -->
+        <mxCell id="e_guard_audit" value="logAccess (&lt; 200 ms)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.765;exitY=1;entryX=0.5;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i2_guard" target="i2_audit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="68" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 4. ReportDataService -> ReportCoreDB (lurus horizontal di y=395) -->
+        <mxCell id="e_real_core" value="baca data tiket inti" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.821;entryX=1;entryY=0.244;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i2_real" target="i1_coredb">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="18" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 5. ReportDataService -> IdentityVaultDB -->
+        <mxCell id="e_real_vault" value="baca PII (khusus Admin)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.235;entryY=0;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i2_real" target="i2_vault">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="78" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 6. ReportService -> IdentityVaultDB (label tepat di atas garis y=515) -->
+        <mxCell id="e_svc_vault" value="simpan PII non-anonim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="i1_svc" target="i2_vault">
+          <mxGeometry x="0.52" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="435" y="297" />
+              <mxPoint x="435" y="515" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- KOTAK LEGENDA RESMI -->
+        <mxCell id="legend_box" value="&lt;b&gt;Legenda &amp;amp; Keterangan Notasi (Sketsa Konseptual Iterasi 2 — Non-UML)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.3;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="610" width="1220" height="162" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="50" y="648" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt1" value="Elemen Hasil Iterasi 1 (Sudah Ada)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="96" y="647" width="235" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls2" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="355" y="648" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt2" value="Komponen Protection Proxy Baru (Iterasi 2)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="401" y="647" width="275" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls3" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=5;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="700" y="646" width="32" height="26" as="geometry" /></mxCell>
+        <mxCell id="lt3" value="Penyimpanan Vault &amp;amp; Audit Log Terisolasi (Baru)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="742" y="647" width="300" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#333333;strokeWidth=1.4;dashed=1;dashPattern=6 4;" vertex="1" parent="1"><mxGeometry x="50" y="690" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt4" value="Batas Zona Isolasi Keamanan Mode Rahasia" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="96" y="689" width="275" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="la1" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="395" y="701" as="sourcePoint" /><mxPoint x="433" y="701" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="lt5" value="Aliran Pemeriksaan Hak Akses &amp;amp; Log Audit" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="441" y="689" width="265" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="la2" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="730" y="701" as="sourcePoint" /><mxPoint x="768" y="701" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="lt6" value="Akses Terbatas IdentityVaultDB (Hanya Simpan Awal / Admin)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="776" y="689" width="430" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="leg_note" value="&lt;i&gt;Catatan Acuan: Sketsa view konseptual ADD 3.0 Iterasi 2 yang menunjukkan penambahan komponen keamanan di atas Iterasi 1 (bukan UML 2.5.1 baku). Rujukan: ADR-002.&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="50" y="728" width="1180" height="34" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

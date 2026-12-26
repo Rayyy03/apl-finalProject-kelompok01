@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="dp-01-strategy" name="01 Strategy Pattern">
+    <mxGraphModel dx="1320" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="660" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Diagram Kelas Pola Desain 1 — Strategy Pattern (DispositionRuleEngine)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.2 (Pola Desain GoF)  |  Driver: QA-01 (Ubah Rute &amp;le; 2 Jam Tanpa Ubah UI), UC-02  |  Keputusan: ADR-001&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Context&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;DispositionRuleEngine&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="50" y="94" width="400" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx_a" value="- _strategies: List[IDispositionStrategy]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ctx">
+          <mxGeometry x="0" y="40" width="400" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="ctx">
+          <mxGeometry x="0" y="74" width="400" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx_o" value="+ registerStrategy(s: IDispositionStrategy, first: bool): void&lt;br&gt;+ resolveUnit(reportType: str, category: str): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ctx">
+          <mxGeometry x="0" y="82" width="400" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ist" value="&amp;laquo;interface&amp;raquo;&lt;br&gt;&lt;b&gt;&lt;i&gt;IDispositionStrategy&lt;/i&gt;&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;swimlaneFillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="720" y="98" width="410" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="ist_a" value="" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ist">
+          <mxGeometry x="0" y="40" width="410" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ist_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#333333;" vertex="1" parent="ist">
+          <mxGeometry x="0" y="58" width="410" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ist_o" value="+ supports(category: str): bool&lt;br&gt;+ getTargetUnit(reportType: str, category: str): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ist">
+          <mxGeometry x="0" y="66" width="410" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;ConcreteStrategy&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;SensitiveRoutingStrategy&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="50" y="360" width="365" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a" value="+ SENSITIVE_CATEGORIES: Set[str]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s1">
+          <mxGeometry x="0" y="40" width="365" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="s1">
+          <mxGeometry x="0" y="72" width="365" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_o" value="+ supports(category: str): bool&lt;br&gt;+ getTargetUnit(reportType: str, category: str): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s1">
+          <mxGeometry x="0" y="80" width="365" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;ConcreteStrategy&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;AcademicRoutingStrategy&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="457" y="360" width="365" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a" value="+ ACADEMIC_CATEGORIES: Set[str]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s2">
+          <mxGeometry x="0" y="40" width="365" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="s2">
+          <mxGeometry x="0" y="72" width="365" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_o" value="+ supports(category: str): bool&lt;br&gt;+ getTargetUnit(reportType: str, category: str): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s2">
+          <mxGeometry x="0" y="80" width="365" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;ConcreteStrategy&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;GeneralRoutingStrategy&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="865" y="360" width="365" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a" value="+ GENERAL_CATEGORIES: Set[str]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s3">
+          <mxGeometry x="0" y="40" width="365" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="s3">
+          <mxGeometry x="0" y="72" width="365" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_o" value="+ supports(category: str): bool&lt;br&gt;+ getTargetUnit(reportType: str, category: str): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="s3">
+          <mxGeometry x="0" y="80" width="365" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="e_aggr" value="1          _strategies          1..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=0;startSize=13;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="160" as="sourcePoint" />
+            <mxPoint x="720" y="160" as="targetPoint" />
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="232" y="360" as="sourcePoint" />
+            <mxPoint x="925" y="222" as="targetPoint" />
+            <Array as="points"><mxPoint x="232" y="292" /><mxPoint x="925" y="292" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="360" as="sourcePoint" />
+            <mxPoint x="925" y="222" as="targetPoint" />
+            <Array as="points"><mxPoint x="640" y="292" /><mxPoint x="925" y="292" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1047" y="360" as="sourcePoint" />
+            <mxPoint x="925" y="222" as="targetPoint" />
+            <Array as="points"><mxPoint x="1047" y="292" /><mxPoint x="925" y="292" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Pola &amp;amp; Standar OMG UML 2.5.1:&lt;/b&gt;  &lt;i&gt;DispositionRuleEngine&lt;/i&gt; (Context) memiliki agregasi &lt;b&gt;1..*&lt;/b&gt; ke &lt;i&gt;&amp;laquo;interface&amp;raquo; IDispositionStrategy&lt;/i&gt; sehingga penambahan aturan kategori baru cukup menambah kelas strategi baru (&lt;i&gt;registerStrategy()&lt;/i&gt;) tanpa mengubah &lt;i&gt;ReportController&lt;/i&gt; (terbukti uji T28 QA-01: +7 baris strategi, 0 baris berubah di UI/Controller)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="50" y="560" width="1180" height="64" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

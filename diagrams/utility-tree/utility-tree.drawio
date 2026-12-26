@@ -1,0 +1,143 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="utility-tree-amanah" name="Utility Tree AMANAH UMI">
+    <mxGraphModel dx="1320" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="760" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Utility Tree Atribut Kualitas — Subsistem Fokus AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 2.2  |  Acuan Karakteristik: ISO/IEC 25010  |  Prioritas: (Kepentingan Bisnis, Kesulitan Teknis)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1200" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Akar Kualitas (Kolom 1: x=30..200) -->
+        <mxCell id="root_node" value="&lt;div style=&quot;font-size:11px;color:#444444;margin-bottom:3px;&quot;&gt;[Akar Kualitas]&lt;/div&gt;&lt;b style=&quot;font-size:13.5px;&quot;&gt;Kualitas Subsistem&lt;br&gt;AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;(Sasaran ADD 3.0)&lt;/span&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="255" width="175" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Kolom 2: Karakteristik ISO/IEC 25010 (x=275..455) -->
+        <mxCell id="attr_1" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[ISO/IEC 25010]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Maintainability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;(Kemudahan Rawat)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="275" y="112" width="180" height="86" as="geometry" />
+        </mxCell>
+
+        <mxCell id="attr_2" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[ISO/IEC 25010]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Security&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;(Keamanan &amp;amp; Privasi)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="275" y="260" width="180" height="86" as="geometry" />
+        </mxCell>
+
+        <mxCell id="attr_3" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[ISO/IEC 25010]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Reliability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;(&amp;amp; Performance)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="275" y="408" width="180" height="86" as="geometry" />
+        </mxCell>
+
+        <!-- Kolom 3: Penyempurnaan / Sub-karakteristik (x=520..725) -->
+        <mxCell id="sub_1" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Sub-karakteristik]&lt;/div&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;Modularity &amp;amp; Modifiability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Isolasi aturan rute disposisi&lt;br&gt;5 jenis &amp;amp; 15 kategori&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="520" y="107" width="210" height="96" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Sub-karakteristik]&lt;/div&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;Confidentiality &amp;amp;&lt;br&gt;Accountability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Proteksi identitas Rahasia &amp;amp; audit&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="520" y="255" width="210" height="96" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_3" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Sub-karakteristik]&lt;/div&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;Fault Tolerance &amp;amp;&lt;br&gt;Time Behaviour&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Ketahanan antrean &amp;amp; cek tiket&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="520" y="403" width="210" height="96" as="geometry" />
+        </mxCell>
+
+        <!-- Kolom 4: Skenario QA Terukur & Prioritas (x=795..1250) -->
+        <mxCell id="qa_01" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:3px;&quot;&gt;&lt;b&gt;Prioritas: (H, M)&lt;/b&gt; — Bisnis: High, Teknis: Medium&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;QA-01: Perubahan Aturan Rute Disposisi&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#999999;margin:5px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11.5px;line-height:1.38;&quot;&gt;Ubah/tambah pemetaan 15 kategori pada &lt;i&gt;DispositionRuleEngine&lt;/i&gt; selesai &amp;le; 2 jam tanpa mengubah &lt;i&gt;ReportController&lt;/i&gt; (0 baris berubah di UI publik, 0 detik &lt;i&gt;downtime&lt;/i&gt;).&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.8;align=center;verticalAlign=middle;spacing=10;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="795" y="92" width="455" height="126" as="geometry" />
+        </mxCell>
+
+        <mxCell id="qa_02" value="&lt;div style=&quot;font-size:11px;color:#111111;margin-bottom:3px;&quot;&gt;&lt;b&gt;Prioritas: (H, H) — ASR Utama&lt;/b&gt; (Bisnis: High, Teknis: High)&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;QA-02: Proteksi Identitas Mode Rahasia &amp;amp; Audit Vault&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#D6B656;margin:5px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11.5px;line-height:1.38;&quot;&gt;100% identitas pelapor tersamar &lt;b&gt;[RAHASIA-TERLINDUNGI]&lt;/b&gt; bagi &lt;i&gt;UnitStaff&lt;/i&gt;, 100% akses langsung ke &lt;i&gt;IdentityVaultDB&lt;/i&gt; ditolak &lt;b&gt;HTTP 403&lt;/b&gt;, dan waktu tulis &lt;i&gt;AuditTrailLogger&lt;/i&gt; &amp;lt; 200 ms.&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;align=center;verticalAlign=middle;spacing=10;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="795" y="240" width="455" height="126" as="geometry" />
+        </mxCell>
+
+        <mxCell id="qa_03" value="&lt;div style=&quot;font-size:11px;color:#111111;margin-bottom:3px;&quot;&gt;&lt;b&gt;Prioritas: (H, H) — ASR Utama&lt;/b&gt; (Bisnis: High, Teknis: High)&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;QA-03: Ketahanan 50 Kiriman Bersamaan &amp;amp; Cek Tiket&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#D6B656;margin:5px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11.5px;line-height:1.38;&quot;&gt;50 kiriman laporan + bukti &amp;le; 10 MB bersamaan tercatat &amp;ge; 99,9% saat gateway lambat/gagal, notifikasi dicoba ulang otomatis &amp;le; 3x ke DLQ, dan respons &lt;i&gt;/amanah/cek&lt;/i&gt; &amp;lt; 2 detik.&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;align=center;verticalAlign=middle;spacing=10;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="795" y="388" width="455" height="126" as="geometry" />
+        </mxCell>
+
+        <!-- Garis Hierarki Orthogonal -->
+        <mxCell id="e_r1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="root_node" target="attr_1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="303" />
+              <mxPoint x="240" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="root_node" target="attr_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="root_node" target="attr_3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="303" />
+              <mxPoint x="240" y="451" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_a1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="attr_1" target="sub_1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_a2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="attr_2" target="sub_2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_a3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="attr_3" target="sub_3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="e_s1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="sub_1" target="qa_01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_s2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="sub_2" target="qa_02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_s3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;" edge="1" parent="1" source="sub_3" target="qa_03"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- KOTAK LEGENDA RESMI -->
+        <mxCell id="legend_box" value="&lt;b&gt;Legenda &amp;amp; Keterangan Notasi (Diagram Konseptual Non-UML)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.3;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="550" width="1220" height="166" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls1" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="50" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lt1" value="Akar Kualitas Sistem" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="96" y="587" width="180" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="295" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lt2" value="Karakteristik Kualitas (ISO/IEC 25010)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="341" y="587" width="250" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="615" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lt3" value="Sub-karakteristik / Penyempurnaan" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="661" y="587" width="240" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls4" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="920" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lt4" value="Skenario ASR Utama Prioritas (H, H)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="966" y="587" width="265" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls5" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="50" y="630" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lt5" value="Skenario Prioritas Tinggi-Menengah (H, M)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="96" y="629" width="275" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="la1" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="641" as="sourcePoint" />
+            <mxPoint x="443" y="641" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt6" value="Dekomposisi Hierarki Kualitas ke Skenario Terukur  |  Skala Nilai: H = High (Tinggi), M = Medium (Menengah), L = Low (Rendah)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="451" y="629" width="770" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="leg_note" value="&lt;i&gt;Catatan Acuan: Utility Tree merupakan diagram konseptual penentuan prioritas ASR (bukan notasi UML 2.5.1 baku). Mengacu pada ISO/IEC 25010:2011 dan L. Bass, P. Clements, &amp;amp; R. Kazman, Software Architecture in Practice, 4th ed. (2021).&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="50" y="670" width="1180" height="36" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

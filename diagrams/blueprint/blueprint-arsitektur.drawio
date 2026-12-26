@@ -1,0 +1,164 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="blueprint-arsitektur-amanah" name="Blueprint Arsitektur AMANAH UMI">
+    <mxGraphModel dx="1360" dy="920" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="880" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Gambar Arsitektur Perangkat Lunak (Blueprint Konsolidasi) — Subsistem Fokus AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.2  |  Konsolidasi Logis Hasil 3 Iterasi ADD 3.0 (QA-01, QA-02, QA-03  |  ADR-001, ADR-002, ADR-003)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="1240" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Baris Atas: Entitas Pengguna & Sistem Eksternal (y=80..168) -->
+        <mxCell id="act_pelapor" value="&lt;div style=&quot;font-size:11px;color:#555555;&quot;&gt;[Pengguna Publik]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Pelapor (SH-01)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Formulir &amp;amp; /amanah/cek Tanpa SSO (CON-01)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="70" y="80" width="300" height="86" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_internal" value="&lt;div style=&quot;font-size:11px;color:#555555;&quot;&gt;[Pengguna Internal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Staf Unit (SH-03) &amp;amp; Admin (SH-02)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Akses Laporan &amp;amp; Verifikasi (Header X-Actor-Role)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="495" y="80" width="320" height="86" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ext_gw" value="&lt;div style=&quot;font-size:11px;color:#555555;&quot;&gt;[Sistem Eksternal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Gateway Email &amp;amp; WhatsApp&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Layanan Pengiriman Pesan Kampus (SMTP / WA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="935" y="80" width="315" height="86" as="geometry" />
+        </mxCell>
+
+        <!-- Koridor y=166..226 (60px ruang kosong untuk panah masuk/keluar) -->
+
+        <!-- Batas Aplikasi Modular Monolith (y=226..668) - judul di x=280..680 tidak dilintasi panah mana pun -->
+        <mxCell id="monolith_box" value="&lt;b&gt;Batas Aplikasi Modular Monolith — Subsistem Inti AMANAH UMI (CON-04)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#333333;strokeWidth=1.6;dashed=1;dashPattern=8 6;verticalAlign=top;align=left;spacingLeft=210;spacingTop=10;fontFamily=Helvetica;fontSize=12.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="226" width="1260" height="442" as="geometry" />
+        </mxCell>
+
+        <!-- Lapisan Presentasi -->
+        <mxCell id="bp_ctrl" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:2px;&quot;&gt;[Lapisan Presentasi / REST API]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;ReportController&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#222222;&quot;&gt;POST /api/reports   &amp;#8226;   GET /api/amanah/cek/{ticket_code}   &amp;#8226;   GET /api/reports/{ticket_code}   &amp;#8226;   GET /api/vault/{identity_ref_id}&lt;/span&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="264" width="795" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Modul 1: Disposisi & Aplikasi -->
+        <mxCell id="bp_mod1" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:2px;&quot;&gt;[Modul 1 — QA-01 / ADR-001]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;ReportService &amp;amp;&lt;br&gt;DispositionRuleEngine&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#CCCCCC;margin:4px 0;&quot;&gt;&lt;span style=&quot;font-size:11px;color:#333333;&quot;&gt;Strategy Pattern (&lt;i&gt;IDispositionStrategy&lt;/i&gt;):&lt;br&gt;Sensitive, Academic, General&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="394" width="355" height="108" as="geometry" />
+        </mxCell>
+
+        <!-- Modul 2: Keamanan & Protection Proxy -->
+        <mxCell id="bp_mod2" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:2px;&quot;&gt;[Modul 2 — QA-02 / ADR-002]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;AccessControlGuard &amp;amp;&lt;br&gt;ReportDataService&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#6C8EBF;margin:4px 0;&quot;&gt;&lt;span style=&quot;font-size:11px;color:#222222;&quot;&gt;Protection Proxy (&lt;i&gt;IReportAccessService&lt;/i&gt;):&lt;br&gt;100% Masking Rahasia &amp;amp; Blokir HTTP 403&lt;/span&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="495" y="394" width="360" height="108" as="geometry" />
+        </mxCell>
+
+        <!-- Modul 3: Antrean Notifikasi Asinkron (y=264..456 agar ruang di bawahnya lega untuk panah logAccess!) -->
+        <mxCell id="bp_mod3" value="&lt;div style=&quot;font-size:11px;color:#333333;margin-bottom:2px;&quot;&gt;[Modul 3 — QA-03 / ADR-003]&lt;/div&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;NotificationQueueBroker, NotificationWorker&lt;br&gt;&amp;amp; ExternalNotificationGateway&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#6C8EBF;margin:5px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11px;line-height:1.38;padding:0 8px;&quot;&gt;&amp;#8226; Antrean pesan asinkron non-blocking&lt;br&gt;&amp;#8226; Retry otomatis &amp;le; 3x  &amp;#8226;  Gagal &amp;gt; 3x ke DLQ&lt;br&gt;&amp;#8226; Isolasi penuh gangguan gateway luar&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;align=center;verticalAlign=middle;spacing=6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="920" y="264" width="335" height="192" as="geometry" />
+        </mxCell>
+
+        <!-- 4 Penyimpanan Terisolasi di Bawah (y=556..648) -->
+        <mxCell id="st_evd" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;EvidenceObjectStore&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#222222;&quot;&gt;IEvidenceRepository&lt;br&gt;Berkas bukti &amp;le; 10 MB&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="60" y="556" width="250" height="92" as="geometry" />
+        </mxCell>
+
+        <mxCell id="st_core" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;ReportCoreDB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#222222;&quot;&gt;IReportRepository (Indeks Unik)&lt;br&gt;0% BLOB &amp;amp; 0% PII (&amp;lt; 2 detik)&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="345" y="556" width="265" height="92" as="geometry" />
+        </mxCell>
+
+        <mxCell id="st_vault" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;IdentityVaultDB&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#222222;&quot;&gt;Basis Data Identitas Terisolasi&lt;br&gt;(Hanya via AccessControlGuard)&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="645" y="556" width="255" height="92" as="geometry" />
+        </mxCell>
+
+        <mxCell id="st_audit_dlq" value="&lt;b style=&quot;font-size:12.5px;&quot;&gt;AuditTrailLogger &amp;amp; DLQ&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;color:#222222;&quot;&gt;Log akses append-only (&amp;lt; 200 ms)&lt;br&gt;&amp;amp; antrean pesan gagal &amp;gt; 3x&lt;/span&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=9;spacingTop=10;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1.6;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="935" y="556" width="320" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- PANAH LURUS & ORTHOGONAL BEBAS PERSILANGAN -->
+        <mxCell id="e_ext1" value="HTTP JSON (UC-01, UC-04)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.201;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="act_pelapor" target="bp_ctrl">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-84" y="-18" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e_ext2" value="HTTP + Role (UC-03)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.92;exitY=1;entryX=0.917;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="act_internal" target="bp_ctrl">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-68" y="-18" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e_ext3" value="SMTP / WA API (retry &amp;le; 3x)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.515;exitY=0;entryX=0.5;entryY=1;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod3" target="ext_gw">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="86" y="-16" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- Presentasi -> Modul 1 & Modul 2 -->
+        <mxCell id="e_c_m1" value="kirim &amp;amp; cek tiket" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.201;exitY=1;entryX=0.451;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_ctrl" target="bp_mod1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-56" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e_c_m2" value="baca laporan / vault" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.88;exitY=1;entryX=0.736;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_ctrl" target="bp_mod2">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="66" y="10" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- Modul 1 -> Modul 3 (enqueue event melalui koridor y=354 dengan label di x=455 jauh dari e_c_m2 x=760!) -->
+        <mxCell id="e_m1_m3" value="enqueue(event)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.88;exitY=0;entryX=0;entryY=0.469;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod1" target="bp_mod3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="372" y="354" />
+              <mxPoint x="920" y="354" />
+            </Array>
+            <mxPoint x="-175" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Modul 1, 2, 3 -> 4 Penyimpanan -->
+        <mxCell id="e_m1_evd" value="saveFile()" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.352;exitY=1;entryX=0.5;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod1" target="st_evd">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-38" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_m1_core" value="save / cek" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.901;exitY=1;entryX=0.132;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod1" target="st_core">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-36" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_m2_core" value="baca tiket" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.181;exitY=1;entryX=0.811;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod2" target="st_core">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="36" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_m2_vault" value="akses Admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.736;exitY=1;entryX=0.451;entryY=0;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod2" target="st_vault">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-44" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- logAccess berjalan di ruang putih y=482 tepat di BAWAH bp_mod3 (y_bottom=456)! Nol tabrakan kotak! -->
+        <mxCell id="e_m2_audit" value="logAccess()" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.815;entryX=0.188;entryY=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod2" target="st_audit_dlq">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="995" y="482" />
+            </Array>
+            <mxPoint x="18" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_m3_dlq" value="moveToDlq()" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.746;exitY=1;entryX=0.734;entryY=0;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bp_mod3" target="st_audit_dlq">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="46" y="10" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- KOTAK LEGENDA RESMI -->
+        <mxCell id="legend_box" value="&lt;b&gt;Legenda &amp;amp; Keterangan Notasi (Blueprint Arsitektur Logis — Non-UML)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.3;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="690" width="1260" height="158" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ls1" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="50" y="726" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt1" value="Komponen API / Keamanan / Antrean" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="96" y="725" width="245" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;" vertex="1" parent="1"><mxGeometry x="360" y="726" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt2" value="Aktor Pengguna / Modul Disposisi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="406" y="725" width="235" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls3" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=5;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="660" y="724" width="32" height="26" as="geometry" /></mxCell>
+        <mxCell id="lt3" value="Basis Data Tiket Inti (ReportCoreDB)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="702" y="725" width="245" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls4" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=5;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.8;" vertex="1" parent="1"><mxGeometry x="965" y="724" width="32" height="26" as="geometry" /></mxCell>
+        <mxCell id="lt4" value="Penyimpanan Terisolasi (Vault / Object Store)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1007" y="725" width="275" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="la1" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="50" y="778" as="sourcePoint" /><mxPoint x="88" y="778" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="lt5" value="Panggilan / Akses Data Sinkron" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="96" y="766" width="230" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="la2" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="360" y="778" as="sourcePoint" /><mxPoint x="398" y="778" as="targetPoint" /></mxGeometry></mxCell>
+        <mxCell id="lt6" value="Aliran Antrean Asinkron / Akses Vault Terbatas" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="406" y="766" width="320" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="ls5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#333333;strokeWidth=1.4;dashed=1;dashPattern=6 4;" vertex="1" parent="1"><mxGeometry x="755" y="767" width="36" height="22" as="geometry" /></mxCell>
+        <mxCell id="lt7" value="Batas Unit Aplikasi Modular Monolith" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="801" y="766" width="265" height="24" as="geometry" /></mxCell>
+
+        <mxCell id="leg_note" value="&lt;i&gt;Catatan Acuan: Blueprint ini memvisualisasikan struktur logis menyeluruh subsistem (dibedakan dari Deployment fisik pada Subbab 4.1.11 dan bukan UML 2.5.1 baku). Acuan: Cervantes &amp;amp; Kazman ADD 3.0 (2016).&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="50" y="806" width="1210" height="34" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

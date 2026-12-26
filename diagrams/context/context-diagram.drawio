@@ -1,0 +1,165 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="context-amanah-umi" name="Diagram Konteks AMANAH UMI">
+    <mxGraphModel dx="1320" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="760" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal Akademik -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Diagram Konteks — Subsistem Fokus Layanan Pengaduan AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.1  |  Driver Terkait: UC-01 s.d. UC-04, QA-01 s.d. QA-03, CON-01 s.d. CON-04&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1200" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Batas Konteks Sistem (In-Scope Boundary) -->
+        <mxCell id="sys_boundary" value="&lt;b&gt;Batas Konteks Sistem (In-Scope)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#555555;strokeWidth=1.5;dashed=1;dashPattern=8 6;verticalAlign=top;align=center;spacingTop=10;fontFamily=Helvetica;fontSize=12.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="450" y="84" width="380" height="356" as="geometry" />
+        </mxCell>
+
+        <!-- Sistem Target Utama -->
+        <mxCell id="core_system" value="&lt;div style=&quot;font-size:11.5px;color:#333333;margin-bottom:4px;&quot;&gt;[Subsistem Target]&lt;/div&gt;&lt;b style=&quot;font-size:13.5px;&quot;&gt;Subsistem Pengelolaan Laporan Mode Rahasia,&lt;br&gt;Aturan Disposisi Kategori, dan Antrean Notifikasi&lt;br&gt;(AMANAH UMI)&lt;/b&gt;&lt;hr size=&quot;1&quot; style=&quot;border-color:#6C8EBF;margin:8px 0;&quot;&gt;&lt;div style=&quot;text-align:left;font-size:11.5px;line-height:1.45;padding:0 6px;&quot;&gt;&amp;#8226; Penerimaan laporan 3 mode privasi &amp;amp; bukti &amp;le; 10 MB&lt;br&gt;&amp;#8226; Penentuan rute 5 jenis &amp;amp; 15 kategori (QA-01)&lt;br&gt;&amp;#8226; Penyamaran identitas Rahasia, Vault &amp;amp; Audit Log (QA-02)&lt;br&gt;&amp;#8226; Antrean notifikasi asinkron &amp;amp; cek tiket /amanah/cek (QA-03)&lt;/div&gt;" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="468" y="132" width="344" height="284" as="geometry" />
+        </mxCell>
+
+        <!-- Catatan Di Luar Ruang Lingkup (Out-of-Scope) -->
+        <mxCell id="out_of_scope" value="&lt;b&gt;Di Luar Ruang Lingkup (Out-of-Scope):&lt;/b&gt;&lt;br&gt;Integrasi Login SSO Akademik  &amp;#8226;  Halaman Berita &amp;amp; Profil Kampus (umi.ac.id)  &amp;#8226;  Dasbor Analitik Pimpinan  &amp;#8226;  Manajemen Akun Server PDTI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#888888;strokeWidth=1.2;dashed=1;dashPattern=5 4;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontSize=11.5;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="350" y="464" width="580" height="58" as="geometry" />
+        </mxCell>
+
+        <!-- Entitas Eksternal 1: Pelapor (Kiri Atas) -->
+        <mxCell id="ext_pelapor" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Pengguna Eksternal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Pelapor (SH-01)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Mahasiswa, Dosen, Tendik,&lt;br&gt;Masyarakat (Tanpa Login SSO)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="25" y="132" width="190" height="112" as="geometry" />
+        </mxCell>
+
+        <!-- Entitas Eksternal 2: Admin Pengelola (Kiri Bawah) -->
+        <mxCell id="ext_admin" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Pengguna Internal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Admin Pengelola AMANAH&lt;br&gt;(SH-02)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Verifikasi laporan, kelola aturan&lt;br&gt;disposisi &amp;amp; audit Identity Vault&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="25" y="304" width="190" height="112" as="geometry" />
+        </mxCell>
+
+        <!-- Entitas Eksternal 3: Staf Unit Kerja (Kanan Atas) -->
+        <mxCell id="ext_unit" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Pengguna Internal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Staf Unit Kerja (SH-03)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Fakultas / Biro / Satgas&lt;br&gt;penerima disposisi tiket&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="132" width="190" height="112" as="geometry" />
+        </mxCell>
+
+        <!-- Entitas Eksternal 4: Gateway Email & WhatsApp (Kanan Bawah) -->
+        <mxCell id="ext_gateway" value="&lt;div style=&quot;font-size:11px;color:#555555;margin-bottom:3px;&quot;&gt;[Sistem Eksternal]&lt;/div&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Gateway Email &amp;amp; WhatsApp&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11.5px;color:#333333;&quot;&gt;Layanan pengiriman notifikasi&lt;br&gt;eksternal (SMTP / API WA)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.6;align=center;verticalAlign=middle;spacing=8;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="304" width="190" height="112" as="geometry" />
+        </mxCell>
+
+        <!-- ALIRAN DATA SINKRON & ASINKRON (Koridor 235px di Kiri & Kanan, Label di Ruang Putih Bersih) -->
+        <!-- 1. Pelapor -> Sistem (y=160) -->
+        <mxCell id="f_pelapor_in" value="Kirim laporan &amp;amp; bukti &amp;le; 10 MB (UC-01)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.099;entryDx=0;entryDy=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ext_pelapor" target="core_system">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 2. Sistem -> Pelapor (y=216) -->
+        <mxCell id="f_pelapor_out" value="Kode tiket &amp;amp; status /amanah/cek (UC-04)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.296;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="core_system" target="ext_pelapor">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 3. Admin -> Sistem (y=332) -->
+        <mxCell id="f_admin_in" value="Verifikasi &amp;amp; kelola aturan rute (UC-02)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.704;entryDx=0;entryDy=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ext_admin" target="core_system">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 4. Sistem -> Admin (y=388) -->
+        <mxCell id="f_admin_out" value="Data Vault sah &amp;amp; log audit / DLQ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.901;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="core_system" target="ext_admin">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 5. Sistem -> Staf Unit (y=160) -->
+        <mxCell id="f_unit_out" value="Tiket disposisi ([RAHASIA-TERLINDUNGI])" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.099;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="core_system" target="ext_unit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 6. Staf Unit -> Sistem (y=216) -->
+        <mxCell id="f_unit_in" value="Tindak lanjut (UC-03; akses Vault -&gt; 403)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.296;entryDx=0;entryDy=0;strokeColor=#222222;strokeWidth=1.5;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ext_unit" target="core_system">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 7. Sistem -> Gateway Email/WA (y=360) -->
+        <mxCell id="f_gateway_out" value="Notifikasi tiket asinkron (retry &amp;le; 3x, QA-03)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.803;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="core_system" target="ext_gateway">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- KOTAK LEGENDA RESMI -->
+        <mxCell id="legend_box" value="&lt;b&gt;Legenda &amp;amp; Keterangan Notasi (Diagram Konseptual Non-UML)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.3;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="25" y="550" width="1230" height="168" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 1 -->
+        <mxCell id="leg_sym_1" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="45" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt_1" value="Subsistem Target (In-Scope)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="91" y="587" width="220" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 2 -->
+        <mxCell id="leg_sym_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="345" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt_2" value="Aktor Pengguna (Eksternal / Internal)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="391" y="587" width="240" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 3 -->
+        <mxCell id="leg_sym_3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="665" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt_3" value="Sistem Eksternal (Pihak Luar)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="711" y="587" width="210" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 4 -->
+        <mxCell id="leg_sym_4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#555555;strokeWidth=1.4;dashed=1;dashPattern=6 4;" vertex="1" parent="1">
+          <mxGeometry x="955" y="588" width="36" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt_4" value="Batas Ruang Lingkup Sistem" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1001" y="587" width="220" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 5: Panah Solid -->
+        <mxCell id="leg_arr_1" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="642" as="sourcePoint" />
+            <mxPoint x="83" y="642" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg_txt_5" value="Aliran Data / Permintaan Sinkron (HTTP)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="91" y="630" width="260" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Item Legenda 6: Panah Putus-Putus -->
+        <mxCell id="leg_arr_2" value="" style="endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="345" y="642" as="sourcePoint" />
+            <mxPoint x="383" y="642" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg_txt_6" value="Aliran Notifikasi Asinkron / Akses Audit Terotorisasi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=11.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="391" y="630" width="350" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Catatan Acuan Non-UML -->
+        <mxCell id="leg_note" value="&lt;i&gt;Catatan Acuan: Diagram Konteks ini menggunakan notasi konseptual berlegenda (bukan diagram Use Case UML 2.5.1 baku). Mengacu pada Rozanski &amp;amp; Woods (2011) dan Cervantes &amp;amp; Kazman, Designing Software Architectures — ADD 3.0 (2016).&lt;/i&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="45" y="672" width="1180" height="36" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

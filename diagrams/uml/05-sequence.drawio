@@ -1,0 +1,327 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="uml-05-sequence" name="05 Sequence Diagram">
+    <mxGraphModel dx="1750" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1710" pageHeight="1210" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16.5px;&quot;&gt;Sequence Diagram (UML 2.5.1) — Alur Kirim Laporan Mode Rahasia, Antrean Notifikasi &amp;amp; Akses UnitStaff&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.8 (Process View)  |  Driver: UC-01, UC-02, UC-03, QA-01, QA-02, QA-03  |  Standar: OMG UML 2.5.1&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="12" width="1650" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#333333;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="846" width="444" height="266" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_tab" value="&lt;b&gt;alt&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=12;flipH=1;flipV=1;fillColor=#DAE8FC;strokeColor=#333333;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="846" width="52" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_g1" value="&lt;b&gt;[mode == Rahasia &amp;amp;&amp;amp; role == UnitStaff]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=#FAFAFA;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="848" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_div" value="" style="endArrow=none;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1228" y="1020" as="sourcePoint" />
+            <mxPoint x="1672" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_g2" value="&lt;b&gt;[else: akses langsung /api/vault &amp;amp;&amp;amp; role != Admin]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=#FAFAFA;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1238" y="1024" width="340" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ph_1" value="&lt;b&gt;Fase 1: Pengiriman Laporan Mode Rahasia &amp;amp; Antrean Notifikasi (UC-01, QA-01, QA-03)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;strokeWidth=1;align=left;spacingLeft=10;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="26" y="158" width="1180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ph_2" value="&lt;b&gt;Fase 2: Akses Laporan Mode Rahasia oleh Staf Unit via Protection Proxy (UC-03, QA-02)&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#BBBBBB;strokeWidth=1;align=left;spacingLeft=10;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="920" y="718" width="752" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_pel" value="&lt;b&gt;:Pelapor&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="71" y="76" width="30" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_pel_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="150" as="sourcePoint" />
+            <mxPoint x="86" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_ctrl" value="&lt;b&gt;:ReportController&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="171" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_ctrl_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="238" y="150" as="sourcePoint" />
+            <mxPoint x="238" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_svc" value="&lt;b&gt;:ReportService&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="323" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_svc_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="150" as="sourcePoint" />
+            <mxPoint x="390" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_eng" value="&lt;b&gt;:Disposition&lt;br&gt;RuleEngine&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="475" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_eng_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="542" y="150" as="sourcePoint" />
+            <mxPoint x="542" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_evd" value="&lt;b&gt;:Evidence&lt;br&gt;ObjectStore&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="627" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_evd_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="694" y="150" as="sourcePoint" />
+            <mxPoint x="694" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_vlt" value="&lt;b&gt;:Identity&lt;br&gt;VaultDB&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="779" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_vlt_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="846" y="150" as="sourcePoint" />
+            <mxPoint x="846" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_db" value="&lt;b&gt;:ReportCoreDB&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="931" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_db_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="998" y="150" as="sourcePoint" />
+            <mxPoint x="998" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_brk" value="&lt;b&gt;:Notification&lt;br&gt;QueueBroker&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1083" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_brk_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="150" as="sourcePoint" />
+            <mxPoint x="1150" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_stf" value="&lt;b&gt;:UnitStaff&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1287" y="76" width="30" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_stf_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1302" y="150" as="sourcePoint" />
+            <mxPoint x="1302" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_grd" value="&lt;b&gt;:AccessControl&lt;br&gt;Guard&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1387" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_grd_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1454" y="150" as="sourcePoint" />
+            <mxPoint x="1454" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ll_aud" value="&lt;b&gt;:AuditTrail&lt;br&gt;Logger&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1539" y="82" width="134" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_aud_line" value="" style="endArrow=none;dashed=1;dashPattern=6 5;html=1;strokeColor=#666666;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1606" y="150" as="sourcePoint" />
+            <mxPoint x="1606" y="1126" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="act_0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="232" y="204" width="12" height="498" as="geometry" />
+        </mxCell>
+        <mxCell id="act_1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="384" y="242" width="12" height="422" as="geometry" />
+        </mxCell>
+        <mxCell id="act_2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="688" y="282" width="12" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="act_3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="536" y="362" width="12" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="act_4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="840" y="442" width="12" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="act_5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="992" y="522" width="12" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="act_6" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="1144" y="602" width="12" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="act_7" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="1448" y="766" width="12" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="act_8" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="992" y="796" width="12" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="act_9" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="940" width="12" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="act_10" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="1054" width="12" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="m_0" value="1: POST /api/reports (Rahasia)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="206" as="sourcePoint" />
+            <mxPoint x="232" y="206" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_1" value="2: submitReport(dto)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="244" y="244" as="sourcePoint" />
+            <mxPoint x="384" y="244" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_2" value="3: saveFile(filename, bytes) [&lt;= 10 MB]" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="396" y="284" as="sourcePoint" />
+            <mxPoint x="688" y="284" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_3" value="4: evidenceMeta {object_key, sha256}" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="688" y="322" as="sourcePoint" />
+            <mxPoint x="396" y="322" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_4" value="5: resolveUnit(type, category)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="396" y="364" as="sourcePoint" />
+            <mxPoint x="536" y="364" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_5" value="6: targetUnit (Satgas PPKS)" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="536" y="402" as="sourcePoint" />
+            <mxPoint x="396" y="402" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_6" value="7: saveIdentity(name, nim, contact)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="396" y="444" as="sourcePoint" />
+            <mxPoint x="840" y="444" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_7" value="8: identity_ref_id" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="482" as="sourcePoint" />
+            <mxPoint x="396" y="482" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_8" value="9: saveReport(coreData_tanpa_PII)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="396" y="524" as="sourcePoint" />
+            <mxPoint x="992" y="524" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_9" value="10: savedTicket (AMANAH-XXXXXX)" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="992" y="562" as="sourcePoint" />
+            <mxPoint x="396" y="562" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_10" value="11: enqueue(ticketEvent) [async]" style="endArrow=open;endFill=0;endSize=9;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="396" y="604" as="sourcePoint" />
+            <mxPoint x="1144" y="604" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_11" value="12: ticketResponse" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="384" y="654" as="sourcePoint" />
+            <mxPoint x="244" y="654" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_12" value="13: HTTP 201 Created {ticket_code}" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="232" y="694" as="sourcePoint" />
+            <mxPoint x="86" y="694" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_13" value="14: getReport(code, UnitStaff)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1302" y="768" as="sourcePoint" />
+            <mxPoint x="1448" y="768" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_14" value="15: findByTicket(ticketCode)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1448" y="798" as="sourcePoint" />
+            <mxPoint x="1004" y="798" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_15" value="16: coreData (privacy=Rahasia)" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1004" y="832" as="sourcePoint" />
+            <mxPoint x="1448" y="832" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_16" value="18: logAccess(UnitStaff, MASKED)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1460" y="944" as="sourcePoint" />
+            <mxPoint x="1600" y="944" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_17" value="19: auditRecord (&lt; 200 ms)" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1600" y="976" as="sourcePoint" />
+            <mxPoint x="1460" y="976" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_18" value="20: HTTP 200 [RAHASIA-TERLINDUNGI]" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1448" y="1004" as="sourcePoint" />
+            <mxPoint x="1302" y="1004" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_19" value="21: logAccess(UnitStaff, DENY_403)" style="endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1460" y="1062" as="sourcePoint" />
+            <mxPoint x="1600" y="1062" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_20" value="22: HTTP 403 Forbidden" style="endArrow=open;endFill=0;endSize=8;dashed=1;dashPattern=6 4;html=1;strokeColor=#444444;strokeWidth=1.3;fontFamily=Helvetica;fontSize=10.5;fontColor=#222222;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1448" y="1094" as="sourcePoint" />
+            <mxPoint x="1302" y="1094" as="targetPoint" />
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_self_17" value="17: maskIdentity() [0 akses Vault]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;endSize=8;html=1;strokeColor=#222222;strokeWidth=1.4;fontFamily=Helvetica;fontSize=10.5;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1460" y="886" as="sourcePoint" />
+            <mxPoint x="1460" y="916" as="targetPoint" />
+            <Array as="points"><mxPoint x="1504" y="886" /><mxPoint x="1504" y="916" /></Array>
+            <mxPoint x="90" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Notasi Standar OMG UML 2.5.1:&lt;/b&gt;  Panah padat penuh = &lt;b&gt;Synchronous Call&lt;/b&gt;  |  Panah padat terbuka = &lt;b&gt;Asynchronous Message&lt;/b&gt; (&lt;i&gt;enqueue&lt;/i&gt; non-blocking)  |  Panah putus-putus terbuka = &lt;b&gt;Return Message&lt;/b&gt;  |  Blok &lt;b&gt;alt&lt;/b&gt; = &lt;i&gt;Combined Fragment&lt;/i&gt; percabangan dengan &lt;b&gt;[guard]&lt;/b&gt; (Masking 100% Rahasia &amp;amp; Tolak HTTP 403)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="26" y="1144" width="1656" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

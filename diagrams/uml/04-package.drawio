@@ -1,0 +1,171 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="uml-04-package" name="04 Package Diagram">
+    <mxGraphModel dx="1420" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1380" pageHeight="920" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal Diagram UML 2.5.1 -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16.5px;&quot;&gt;Package Diagram (UML 2.5.1) — Struktur Paket &amp;amp; Modul Kode Prototipe AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.7 (Development View)  |  Organisasi Folder Kode prototype/ (Bukan Node Fisik)  |  Standar: OMG UML 2.5.1&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="14" width="1300" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Root Package: prototype -->
+        <mxCell id="pkg_root" value="&amp;laquo;package&amp;raquo; prototype" style="shape=folder;fontStyle=1;tabWidth=195;tabHeight=28;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#FAFAFA;strokeColor=#222222;strokeWidth=1.8;fontFamily=Helvetica;fontSize=12.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="35" y="76" width="930" height="734" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-package: tests (run_tests.py) -->
+        <mxCell id="pkg_tests" value="&amp;laquo;package&amp;raquo; tests" style="shape=folder;fontStyle=1;tabWidth=155;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="68" y="122" width="380" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_tests_txt" value="&lt;b&gt;run_tests.py&lt;/b&gt; (Skrip Verifikasi Otomatis T28)&lt;br&gt;&amp;#8226; test_qa01_maintainability_strategy()&lt;br&gt;&amp;#8226; test_qa02_security_proxy_vault()&lt;br&gt;&amp;#8226; test_qa03_reliability_queue_and_tracking()" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="74" y="152" width="368" height="82" as="geometry" />
+        </mxCell>
+
+        <!-- Inner Container Package: prototype.src -->
+        <mxCell id="pkg_src" value="&amp;laquo;package&amp;raquo; prototype.src" style="shape=folder;fontStyle=1;tabWidth=205;tabHeight=26;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="68" y="274" width="864" height="514" as="geometry" />
+        </mxCell>
+
+        <!-- 1. src.main -->
+        <mxCell id="pkg_main" value="&amp;laquo;package&amp;raquo; src.main" style="shape=folder;fontStyle=1;tabWidth=175;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="275" y="318" width="450" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_main_txt" value="&lt;b&gt;main.py&lt;/b&gt; (Presentasi REST &amp;amp; Orkestrasi Aplikasi)&lt;br&gt;&amp;#8226; ReportController (4 endpoint HTTP JSON FastAPI)&lt;br&gt;&amp;#8226; ReportService, ReportCreateRequest, create_app()" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="282" y="348" width="436" height="84" as="geometry" />
+        </mxCell>
+
+        <!-- 2. src.disposition -->
+        <mxCell id="pkg_disp" value="&amp;laquo;package&amp;raquo; src.disposition" style="shape=folder;fontStyle=1;tabWidth=205;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="96" y="494" width="366" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_disp_txt" value="&lt;b&gt;disposition.py&lt;/b&gt; (Modul 1 Strategy Pattern — QA-01)&lt;br&gt;&amp;#8226; IDispositionStrategy, DispositionRuleEngine&lt;br&gt;&amp;#8226; Sensitive / Academic / GeneralRoutingStrategy" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="102" y="524" width="354" height="86" as="geometry" />
+        </mxCell>
+
+        <!-- 3. src.security -->
+        <mxCell id="pkg_sec" value="&amp;laquo;package&amp;raquo; src.security" style="shape=folder;fontStyle=1;tabWidth=185;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="538" y="494" width="366" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_sec_txt" value="&lt;b&gt;security.py&lt;/b&gt; (Modul 2 Protection Proxy — QA-02)&lt;br&gt;&amp;#8226; IReportAccessService, AccessControlGuard&lt;br&gt;&amp;#8226; ReportDataService, IdentityVaultDB, AuditTrailLogger" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="544" y="524" width="354" height="86" as="geometry" />
+        </mxCell>
+
+        <!-- 4. src.notification -->
+        <mxCell id="pkg_notif" value="&amp;laquo;package&amp;raquo; src.notification" style="shape=folder;fontStyle=1;tabWidth=205;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="96" y="648" width="366" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_notif_txt" value="&lt;b&gt;notification.py&lt;/b&gt; (Antrean Asinkron — QA-03)&lt;br&gt;&amp;#8226; NotificationQueueBroker (Queue &amp;amp; DLQ)&lt;br&gt;&amp;#8226; NotificationWorker (Retry &amp;le; 3x), ExternalNotificationGateway" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="102" y="678" width="354" height="84" as="geometry" />
+        </mxCell>
+
+        <!-- 5. src.storage -->
+        <mxCell id="pkg_stor" value="&amp;laquo;package&amp;raquo; src.storage" style="shape=folder;fontStyle=1;tabWidth=185;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="538" y="648" width="366" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_stor_txt" value="&lt;b&gt;storage.py&lt;/b&gt; (Modul 3 Repository Pattern — ADR-001)&lt;br&gt;&amp;#8226; IReportRepository &amp;amp; ReportCoreDB (Indeks Unik)&lt;br&gt;&amp;#8226; IEvidenceRepository &amp;amp; EvidenceObjectStore (&amp;le; 10 MB)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="544" y="678" width="354" height="84" as="geometry" />
+        </mxCell>
+
+        <!-- ================= PAKET PUSTAKA EKSTERNAL (DI LUAR PROTOTYPE) ================= -->
+        <mxCell id="pkg_ext_web" value="&amp;laquo;external package&amp;raquo; fastapi &amp;amp; pydantic" style="shape=folder;fontStyle=1;tabWidth=260;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="318" width="315" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_ext_web_txt" value="Pustaka Web API &amp;amp; Validasi Skema:&lt;br&gt;&amp;#8226; fastapi (FastAPI, Header, HTTPException)&lt;br&gt;&amp;#8226; pydantic (BaseModel, Field)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1036" y="350" width="302" height="82" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pkg_ext_std" value="&amp;laquo;external package&amp;raquo; python_stdlib" style="shape=folder;fontStyle=1;tabWidth=245;tabHeight=24;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;collapsible=0;whiteSpace=wrap;fillColor=#F5F5F5;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="566" width="315" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_ext_std_txt" value="Pustaka Standar Python 3:&lt;br&gt;&amp;#8226; sqlite3 (WAL local persistence)&lt;br&gt;&amp;#8226; queue, threading (async worker)&lt;br&gt;&amp;#8226; hashlib, abc, uuid, pathlib" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1036" y="598" width="302" height="94" as="geometry" />
+        </mxCell>
+
+        <!-- ================= DEPENDENSI PAKET PUTUS-PUTUS («import») ================= -->
+        <!-- tests -> src.main -->
+        <mxCell id="dep_t_main" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.55;entryX=0.5;entryY=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="pkg_tests" target="pkg_main">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="187" />
+            </Array>
+            <mxPoint x="-10" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- tests -> src.disposition (koridor kiri x=165) -->
+        <mxCell id="dep_t_disp" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.26;exitY=1;entryX=0.19;entryY=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_tests" target="pkg_disp">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="32" y="25" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- src.main -> src.disposition -->
+        <mxCell id="dep_m_disp" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.18;exitY=1;entryX=0.71;entryY=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_main" target="pkg_disp">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="-34" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- src.main -> src.security -->
+        <mxCell id="dep_m_sec" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.82;exitY=1;entryX=0.29;entryY=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_main" target="pkg_sec">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="34" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- src.main -> src.notification (koridor tengah x=486) -->
+        <mxCell id="dep_m_notif" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.47;exitY=1;entryX=1;entryY=0.55;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_main" target="pkg_notif">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="486" y="714" />
+            </Array>
+            <mxPoint x="0" y="-76" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- src.main -> src.storage (koridor tengah x=514) -->
+        <mxCell id="dep_m_stor" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.53;exitY=1;entryX=0;entryY=0.55;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_main" target="pkg_stor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514" y="714" />
+            </Array>
+            <mxPoint x="0" y="34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- src.security -> src.storage -->
+        <mxCell id="dep_s_stor" value="&amp;laquo;import&amp;raquo; (IReportRepository)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_sec" target="pkg_stor">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="82" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- src.main -> fastapi & pydantic -->
+        <mxCell id="dep_m_web" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.55;entryX=0;entryY=0.55;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_main" target="pkg_ext_web">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="32" y="-12" as="offset" /></mxGeometry>
+        </mxCell>
+
+        <!-- src.security & src.storage -> python_stdlib -->
+        <mxCell id="dep_sec_std" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.6;entryX=0;entryY=0.35;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_sec" target="pkg_ext_std">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="988" y="568" />
+              <mxPoint x="988" y="613" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="dep_stor_std" value="&amp;laquo;import&amp;raquo;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.55;entryX=0;entryY=0.72;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=8;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="pkg_stor" target="pkg_ext_std">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="988" y="714" />
+              <mxPoint x="988" y="662" />
+            </Array>
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Catatan Kepatuhan Notasi UML 2.5.1 -->
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Notasi Standar OMG UML 2.5.1:&lt;/b&gt;  Simbol folder bertab &lt;b&gt;&amp;laquo;package&amp;raquo;&lt;/b&gt; merepresentasikan pengelompokan struktur kode/modul perangkat lunak pada &lt;i&gt;prototype/src/&lt;/i&gt; (bukan node perangkat keras/deployment)  |  Panah putus-putus terbuka &lt;b&gt;&amp;laquo;import&amp;raquo;&lt;/b&gt; menunjukkan arah dependensi searah bebas siklus (&lt;i&gt;acyclic dependencies&lt;/i&gt;) antar-paket." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="35" y="832" width="1310" height="56" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

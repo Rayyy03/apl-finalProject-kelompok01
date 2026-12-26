@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="dp-03-repository" name="03 Repository Pattern">
+    <mxGraphModel dx="1320" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="810" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Diagram Kelas Pola Desain 3 — Repository Pattern (ReportCoreDB &amp;amp; EvidenceObjectStore)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.2 (Murni Repository Pattern — Tanpa Antrean)  |  Driver: QA-03, CON-02, UC-01, UC-04  |  Keputusan: ADR-001&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1220" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="svc" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;Domain Service&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReportService&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="415" y="92" width="450" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_a" value="+ report_repo: IReportRepository&lt;br&gt;+ evidence_repo: IEvidenceRepository" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="svc">
+          <mxGeometry x="0" y="40" width="450" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="svc">
+          <mxGeometry x="0" y="86" width="450" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="svc_o" value="+ submitReport(dto: ReportCreateRequest): Dict&lt;br&gt;+ trackTicketPublic(ticketCode: str): Optional[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="svc">
+          <mxGeometry x="0" y="94" width="450" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="irep" value="&amp;laquo;interface&amp;raquo; &amp;laquo;Repository&amp;raquo;&lt;br&gt;&lt;b&gt;&lt;i&gt;IReportRepository&lt;/i&gt;&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;swimlaneFillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="85" y="328" width="470" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="irep_a" value="" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="irep">
+          <mxGeometry x="0" y="40" width="470" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="irep_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#333333;" vertex="1" parent="irep">
+          <mxGeometry x="0" y="58" width="470" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="irep_o" value="+ saveReport(report: Dict): Dict&lt;br&gt;+ findByTicket(ticketCode: str): Optional[Dict]&lt;br&gt;+ updateStatus(ticketCode: str, newStatus: str): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="irep">
+          <mxGeometry x="0" y="66" width="470" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="ievd" value="&amp;laquo;interface&amp;raquo; &amp;laquo;Repository&amp;raquo;&lt;br&gt;&lt;b&gt;&lt;i&gt;IEvidenceRepository&lt;/i&gt;&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;swimlaneFillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="725" y="328" width="470" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ievd_a" value="" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ievd">
+          <mxGeometry x="0" y="40" width="470" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="ievd_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#333333;" vertex="1" parent="ievd">
+          <mxGeometry x="0" y="58" width="470" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="ievd_o" value="+ saveFile(filename: str, content: bytes): Dict&lt;br&gt;+ deleteFile(objectKey: str): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="ievd">
+          <mxGeometry x="0" y="66" width="470" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="core" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;ConcreteRepository&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReportCoreDB&lt;/b&gt; &lt;span style=&quot;font-size:10.5px;&quot;&gt;(SQLite WAL — 0% BLOB &amp;amp; 0% PII)&lt;/span&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;swimlaneFillColor=#FFFFFF;strokeColor=#6C8EBF;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="85" y="544" width="470" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="core_a" value="- _db_path: Path&lt;br&gt;- _lock: Lock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="core">
+          <mxGeometry x="0" y="40" width="470" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="core_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#6C8EBF;" vertex="1" parent="core">
+          <mxGeometry x="0" y="84" width="470" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="core_o" value="+ saveReport(report: Dict): Dict&lt;br&gt;+ findByTicket(ticketCode: str): Optional[Dict]&lt;br&gt;+ updateStatus(ticketCode: str, newStatus: str): bool&lt;br&gt;+ inspectColumns(): List[Dict]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="core">
+          <mxGeometry x="0" y="92" width="470" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="evd" value="&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;&amp;laquo;ConcreteRepository&amp;raquo;&lt;/span&gt;&lt;br&gt;&lt;b&gt;EvidenceObjectStore&lt;/b&gt; &lt;span style=&quot;font-size:10.5px;&quot;&gt;(Object Storage &amp;le; 10 MB)&lt;/span&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;swimlaneFillColor=#FFFFFF;strokeColor=#D6B656;strokeWidth=1.6;fontFamily=Helvetica;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="725" y="544" width="470" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="evd_a" value="+ MAX_SIZE_BYTES: int = 10485760&lt;br&gt;+ ALLOWED_EXTENSIONS: Set[str]&lt;br&gt;- _storage_dir: Path" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="evd">
+          <mxGeometry x="0" y="40" width="470" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="evd_l" value="" style="line;strokeWidth=1;fillColor=none;rotatable=0;points=[];portConstraint=eastwest;strokeColor=#D6B656;" vertex="1" parent="evd">
+          <mxGeometry x="0" y="102" width="470" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="evd_o" value="+ saveFile(filename: str, content: bytes): Dict&lt;br&gt;+ deleteFile(objectKey: str): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#111111;" vertex="1" parent="evd">
+          <mxGeometry x="0" y="110" width="470" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_rep" value="1     report_repo     1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="244" as="sourcePoint" />
+            <mxPoint x="320" y="328" as="targetPoint" />
+            <Array as="points"><mxPoint x="540" y="286" /><mxPoint x="320" y="286" /></Array>
+            <mxPoint x="-22" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s_evd" value="1     evidence_repo     1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=9;strokeColor=#222222;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="244" as="sourcePoint" />
+            <mxPoint x="960" y="328" as="targetPoint" />
+            <Array as="points"><mxPoint x="740" y="286" /><mxPoint x="960" y="286" /></Array>
+            <mxPoint x="22" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r_core" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="544" as="sourcePoint" />
+            <mxPoint x="320" y="468" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r_evd" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=6 4;endArrow=block;endFill=0;endSize=11;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="960" y="544" as="sourcePoint" />
+            <mxPoint x="960" y="468" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Pola &amp;amp; Standar OMG UML 2.5.1:&lt;/b&gt;  Pola Desain 3 berfokus murni pada &lt;b&gt;Repository Pattern&lt;/b&gt; (memisahkan kontrak persistensi tiket terindeks unik di &lt;i&gt;ReportCoreDB&lt;/i&gt; dari penyimpanan berkas bukti &amp;le; 10 MB di &lt;i&gt;EvidenceObjectStore&lt;/i&gt;), sehingga penggantian SQLite/lokal ke PostgreSQL/MinIO cukup menukar kelas implementasi tanpa mengubah &lt;i&gt;ReportService&lt;/i&gt;." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="85" y="742" width="1110" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

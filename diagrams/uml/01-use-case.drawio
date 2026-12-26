@@ -1,0 +1,147 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.7.17">
+  <diagram id="uml-01-use-case" name="01 Use Case Diagram">
+    <mxGraphModel dx="1320" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="860" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Judul Formal Diagram UML 2.5.1 -->
+        <mxCell id="title_box" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Use Case Diagram (UML 2.5.1) — Subsistem Fokus AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#444444;&quot;&gt;Subbab 4.1.4 (+1 Scenario View)  |  Driver: UC-01 s.d. UC-04, QA-01 s.d. QA-03, CON-01 s.d. CON-03  |  Standar: OMG UML 2.5.1&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="14" width="1200" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- System Boundary Box (Batas Subsistem) -->
+        <mxCell id="sys_boundary" value="&lt;b style=&quot;font-size:13.5px;&quot;&gt;Subsistem Fokus AMANAH UMI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;color:#444444;&quot;&gt;(Pengelolaan Laporan Mode Rahasia, Aturan Disposisi Kategori &amp;amp; Antrean Notifikasi Tiket)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#222222;strokeWidth=1.8;verticalAlign=top;align=center;spacingTop=10;fontFamily=Helvetica;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="245" y="76" width="790" height="664" as="geometry" />
+        </mxCell>
+
+        <!-- ================= 4 AKTOR EKSTERNAL (SELURUHNYA STICK FIGURE DI LUAR BOUNDARY) ================= -->
+        <!-- 1. Pelapor (SH-01) -->
+        <mxCell id="act_pelapor" value="&lt;b&gt;Pelapor (SH-01)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;Sivitas Akademika / Publik&lt;br&gt;(Tanpa Login SSO)&lt;/span&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="96" y="290" width="36" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- 2. Staf Unit Kerja (SH-03) -->
+        <mxCell id="act_staff" value="&lt;b&gt;Staf Unit Kerja (SH-03)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;Penerima Disposisi Unit&lt;br&gt;(Peran: UnitStaff)&lt;/span&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="96" y="520" width="36" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- 3. Sistem Eksternal: Gateway Email & WhatsApp (WAJIB STICK FIGURE SESUAI ATURAN DOSEN) -->
+        <mxCell id="act_gateway" value="&amp;laquo;external system&amp;raquo;&lt;br&gt;&lt;b&gt;Gateway Email &amp;amp; WhatsApp&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;Layanan Pesan Eksternal&lt;/span&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1146" y="254" width="36" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- 4. Admin Pengelola (SH-02) -->
+        <mxCell id="act_admin" value="&lt;b&gt;Admin Pengelola (SH-02)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#444444;&quot;&gt;Verifikator &amp;amp; Pengelola Aturan&lt;br&gt;(Peran: Admin)&lt;/span&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1146" y="476" width="36" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- ================= USE CASES (ELIPS DI DALAM BOUNDARY) ================= -->
+        <!-- Kolom Kiri -->
+        <mxCell id="uc01a" value="&lt;b&gt;UC-01a: Unggah Berkas Bukti&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#333333;&quot;&gt;(Validasi Format &amp;amp; Ukuran &amp;le; 10 MB)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="290" y="132" width="286" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc01" value="&lt;b&gt;UC-01: Kirim Laporan Pengaduan&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#222222;&quot;&gt;(Mode Terbuka / Rahasia / Anonim)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="290" y="256" width="286" height="74" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc04" value="&lt;b&gt;UC-04: Lacak Status Tiket Publik&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#222222;&quot;&gt;(/amanah/cek — Tanpa Login SSO)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="290" y="388" width="286" height="74" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc03" value="&lt;b&gt;UC-03: Buka &amp;amp; Tindak Lanjuti Laporan&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#222222;&quot;&gt;(Proteksi &amp;amp; Masking Mode Rahasia)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="290" y="518" width="286" height="76" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc03a" value="&lt;b&gt;UC-03a: Verifikasi Hak Akses&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#333333;&quot;&gt;&amp;amp; Catat Audit Log (&amp;lt; 200 ms)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="290" y="646" width="286" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Kolom Kanan -->
+        <mxCell id="uc01b" value="&lt;b&gt;UC-01b: Antrekan &amp;amp; Kirim Notifikasi&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#333333;&quot;&gt;Tiket Asinkron (Retry &amp;le; 3x &amp;amp; DLQ)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="712" y="256" width="288" height="74" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc02" value="&lt;b&gt;UC-02: Tentukan &amp;amp; Kelola Rute&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#222222;&quot;&gt;Disposisi Kategori (5 Jenis &amp;amp; 15 Kategori)&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="712" y="388" width="288" height="74" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc03b" value="&lt;b&gt;UC-03b: Buka Identitas Pelapor&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10.5px;color:#333333;&quot;&gt;dari Identity Vault Terisolasi&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=1.7;fontFamily=Helvetica;fontSize=11.5;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="712" y="612" width="288" height="74" as="geometry" />
+        </mxCell>
+
+        <!-- ================= ASOSIASI AKTOR <-> USE CASE (GARIS UTUH LURUS TANPA PANAH) ================= -->
+        <!-- Pelapor — UC-01 -->
+        <mxCell id="assoc_1" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;entryX=0;entryY=0.5;" edge="1" parent="1" source="act_pelapor" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Pelapor — UC-04 -->
+        <mxCell id="assoc_2" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;entryX=0;entryY=0.5;" edge="1" parent="1" source="act_pelapor" target="uc04">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Staf Unit Kerja — UC-03 -->
+        <mxCell id="assoc_3" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;entryX=0;entryY=0.5;" edge="1" parent="1" source="act_staff" target="uc03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Gateway Email & WhatsApp — UC-01b -->
+        <mxCell id="assoc_4" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;exitX=1;exitY=0.5;" edge="1" parent="1" source="uc01b" target="act_gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Admin Pengelola — UC-02 -->
+        <mxCell id="assoc_5" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;exitX=1;exitY=0.6;" edge="1" parent="1" source="uc02" target="act_admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Admin Pengelola — UC-03 (koridor lurus bebas elips y=545->515) -->
+        <mxCell id="assoc_6" value="" style="endArrow=none;startArrow=none;html=1;strokeColor=#222222;strokeWidth=1.6;exitX=1;exitY=0.38;" edge="1" parent="1" source="uc03" target="act_admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- RELASI include (BASE ke INCLUDED) & extend (EXTENSION ke BASE) -->
+        <!-- UC-01a [extend] ke UC-01 (Extension ke Base) -->
+        <mxCell id="rel_ext_1" value="&amp;laquo;extend&amp;raquo;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#444444;&quot;&gt;[melampirkan bukti]&lt;/span&gt;" style="endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="uc01a" target="uc01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC-01 [include] ke UC-01b (Base ke Included) -->
+        <mxCell id="rel_inc_1" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.4;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="uc01" target="uc01b">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC-01 [include] ke UC-02 (Base ke Included) -->
+        <mxCell id="rel_inc_2" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.4;exitX=0.92;exitY=0.85;entryX=0;entryY=0.35;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="uc01" target="uc02">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC-03 [include] ke UC-03a (Base ke Included) -->
+        <mxCell id="rel_inc_3" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="uc03" target="uc03a">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC-03b [extend] ke UC-03 (Extension ke Base) -->
+        <mxCell id="rel_ext_2" value="&amp;laquo;extend&amp;raquo;&lt;br&gt;&lt;span style=&quot;font-size:10px;color:#444444;&quot;&gt;[peran == Admin]&lt;/span&gt;" style="endArrow=open;endFill=0;endSize=9;dashed=1;dashPattern=6 4;html=1;strokeColor=#333333;strokeWidth=1.4;exitX=0;exitY=0.45;entryX=0.95;entryY=0.76;fontFamily=Helvetica;fontSize=11;fontColor=#111111;labelBackgroundColor=#FAFAFA;" edge="1" parent="1" source="uc03b" target="uc03">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Catatan Kepatuhan Notasi UML 2.5.1 -->
+        <mxCell id="uml_note" value="&lt;b&gt;Keterangan Notasi Standar OMG UML 2.5.1:&lt;/b&gt;  (1) Seluruh aktor eksternal (manusia &amp;amp; sistem luar) memakai simbol &lt;i&gt;stick figure&lt;/i&gt; di luar batas sistem;  (2) Garis utuh tanpa panah = Asosiasi partisipasi aktor;  (3) Panah putus-putus &lt;b&gt;&amp;laquo;include&amp;raquo;&lt;/b&gt; mengarah dari &lt;i&gt;base&lt;/i&gt; ke &lt;i&gt;included use case&lt;/i&gt; (wajib);  (4) Panah putus-putus &lt;b&gt;&amp;laquo;extend&amp;raquo;&lt;/b&gt; mengarah dari &lt;i&gt;extension&lt;/i&gt; ke &lt;i&gt;base use case&lt;/i&gt; (kondisional)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.2;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=14;fontFamily=Helvetica;fontSize=11;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="40" y="768" width="1200" height="58" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
